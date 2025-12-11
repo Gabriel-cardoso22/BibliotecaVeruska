@@ -1,0 +1,14 @@
+C:\Users\boi\BibliotecaVeruska\Biblioteca\bin\Debug\net10.0\Biblioteca.deps.json
+C:\Users\boi\BibliotecaVeruska\Biblioteca\bin\Debug\net10.0\Biblioteca.runtimeconfig.json
+C:\Users\boi\BibliotecaVeruska\Biblioteca\bin\Debug\net10.0\Biblioteca.dll
+C:\Users\boi\BibliotecaVeruska\Biblioteca\bin\Debug\net10.0\Biblioteca.pdb
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\Biblioteca.csproj.AssemblyReference.cache
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\Biblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\Biblioteca.AssemblyInfoInputs.cache
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\Biblioteca.AssemblyInfo.cs
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\Biblioteca.dll
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\refint\Biblioteca.dll
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\Biblioteca.pdb
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\Biblioteca.genruntimeconfig.cache
+C:\Users\boi\BibliotecaVeruska\Biblioteca\obj\Debug\net10.0\ref\Biblioteca.dll
